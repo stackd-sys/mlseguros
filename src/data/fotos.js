@@ -255,6 +255,52 @@ export const fotos = {
     "pagina": "https://unsplash.com/photos/a-path-leads-to-a-building-overlooking-the-ocean-ev3VGZwHLg8",
     "licenca": "Licença Unsplash (https://unsplash.com/license): uso comercial gratuito, atribuição não obrigatória",
     "alt": "Passeio no alto da falésia com uma capela branca"
+  },
+  "ppr": {
+    "ficheiro": "mealheiro-moedas-eE4uRsnNCsI",
+    "largura": 2400,
+    "altura": 1600,
+    "autor": "Sasun Bughdaryan",
+    "pagina": "https://unsplash.com/photos/coins-falling-into-a-white-piggy-bank-eE4uRsnNCsI",
+    "licenca": "Licença Unsplash (https://unsplash.com/license): uso comercial gratuito, atribuição não obrigatória",
+    "alt": "Mealheiro branco com moedas a cair",
+    "pos": "25% 85%"
+  },
+  "ppr2": {
+    "ficheiro": "moedas-euro-pilhas-OApHds2yEGQ",
+    "largura": 2400,
+    "altura": 1600,
+    "autor": "Ibrahim Rifath",
+    "pagina": "https://unsplash.com/photos/stacked-round-gold-colored-coins-on-white-surface-OApHds2yEGQ",
+    "licenca": "Licença Unsplash (https://unsplash.com/license): uso comercial gratuito, atribuição não obrigatória",
+    "alt": "Pilhas de moedas de cêntimo de euro, cada vez mais altas"
+  },
+  "investimento": {
+    "ficheiro": "notas-moedas-euro-_98fLA8BFMY",
+    "largura": 2400,
+    "altura": 1600,
+    "autor": "Willfried Wende",
+    "pagina": "https://unsplash.com/photos/a-pile-of-money-with-a-stack-of-coins-next-to-it-_98fLA8BFMY",
+    "licenca": "Licença Unsplash (https://unsplash.com/license): uso comercial gratuito, atribuição não obrigatória",
+    "alt": "Notas de euro com pilhas de moedas por cima"
+  },
+  "investimento2": {
+    "ficheiro": "ampulheta-KYxXMTpTzek",
+    "largura": 2400,
+    "altura": 1578,
+    "autor": "Quilia",
+    "pagina": "https://unsplash.com/photos/clear-hour-glass-with-brown-frame-KYxXMTpTzek",
+    "licenca": "Licença Unsplash (https://unsplash.com/license): uso comercial gratuito, atribuição não obrigatória",
+    "alt": "Ampulheta de madeira sobre uma mesa branca"
+  },
+  "vidaCredito": {
+    "ficheiro": "notas-euro-chaves-casa-Po3lFdnM1lA",
+    "largura": 2400,
+    "altura": 1601,
+    "autor": "Jakub Żerdzicki",
+    "pagina": "https://unsplash.com/photos/a-pile-of-money-sitting-next-to-a-calculator-Po3lFdnM1lA",
+    "licenca": "Licença Unsplash (https://unsplash.com/license): uso comercial gratuito, atribuição não obrigatória",
+    "alt": "Notas de euro, moedas e chaves de casa ao lado de uma calculadora"
   }
 };
 

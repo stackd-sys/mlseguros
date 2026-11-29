@@ -223,8 +223,8 @@ export const ramos = [
     short: 'Planos Poupança Reforma e seguros de poupança, com dedução no IRS, para juntar para a reforma ou outro objetivo.',
     seoTitle: 'PPR e Seguros de Poupança na Ericeira e Mafra',
     seoDescription: 'Planos Poupança Reforma e seguros de poupança de várias seguradoras. Dedução no IRS, prazos e resgates explicados por um mediador na Ericeira.',
-    image: 'sobre3',
-    image2: 'passoConversa',
+    image: 'ppr',
+    image2: 'ppr2',
     intro: 'Um PPR serve para juntar dinheiro para a reforma e ainda dá uma dedução no IRS. De um plano para outro mudam as comissões, o risco e o capital garantido. Comparamos os planos das seguradoras com quem trabalhamos e explicamos as regras de resgate antes de subscrever.',
     coberturasTitulo: 'O que muda de um plano para outro',
     coverages: [
@@ -254,8 +254,8 @@ export const ramos = [
     short: 'Seguros de capitalização e unit-linked, para pôr o dinheiro a render durante vários anos, com menos imposto ao fim de 5 e de 8 anos.',
     seoTitle: 'Seguro de Investimento e Capitalização',
     seoDescription: 'Seguros de capitalização e unit-linked de várias seguradoras. Capital garantido ou fundos, prazos e impostos explicados por um mediador na Ericeira.',
-    image: 'passoPropostas',
-    image2: 'sobre',
+    image: 'investimento',
+    image2: 'investimento2',
     intro: 'Os seguros de investimento servem para pôr o dinheiro a render a médio e longo prazo. Há duas famílias: os de capital garantido, em que a seguradora garante o que investiu, e os unit-linked, que investem em fundos e podem render mais, com risco. Mostramos as duas e o que cada uma custa.',
     coberturasTitulo: 'O que muda de um seguro para outro',
     coverages: [
