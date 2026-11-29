@@ -1,5 +1,8 @@
-// Linhas de assistência das seguradoras com mais apólices na ML (contagens do CRM).
+// Linhas de assistência das seguradoras com quem a ML trabalha e das que têm mais apólices na ML (contagens do CRM).
 // Só números lidos no site da própria seguradora. Rever de seis em seis meses: os números mudam.
+// Fontes (29/11/2026):
+// - Mapfre: mapfre.pt/particulares/contactos/ (Assistência Automóvel 24h e Outras Assistências 24h)
+// - Ageas: ageas.pt/particulares/apoio-ao-cliente/linhas-de-apoio/, /tive-um-acidente/acidente-automovel/ e /acidente-em-casa/
 // Fontes (22/11/2026):
 // - Fidelidade: fidelidade.pt/blog/imprevisto-na-estrada-assistencia-em-viagem-em-4-passos, /perguntas-frequentes-fidelidade, /particulares/habitacao/utilizar/participar-sinistro-casa
 // - Victoria: victoria-seguros.pt/wps/portal/institucional/victoria/contactos (rodapé e páginas de sinistros)
@@ -68,6 +71,21 @@ export const assistencia = {
         { tipo: 'Automóvel, a partir do estrangeiro', numero: '+351 210 049 291', tel: '+351210049291', nota: INTERNACIONAL },
         { tipo: 'Casa, 24 horas', numero: '213 108 300', tel: '+351213108300', nota: FIXA },
       ],
+    },
+    {
+      nome: 'Mapfre',
+      site: 'https://www.mapfre.pt',
+      linhas: [
+        { tipo: 'Automóvel, casa e outras assistências, 24 horas', numero: '210 739 283', tel: '+351210739283', nota: FIXA },
+      ],
+    },
+    {
+      nome: 'Ageas',
+      site: 'https://www.ageas.pt',
+      linhas: [
+        { tipo: 'Automóvel e casa, 24 horas', numero: '213 102 450', tel: '+351213102450', nota: FIXA },
+      ],
+      aviso: 'Na casa, a assistência só funciona se a apólice tiver esta cobertura.',
     },
   ],
 };
