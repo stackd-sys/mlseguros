@@ -41,7 +41,7 @@ export const assistencia = {
       ],
     },
     {
-      nome: 'Generali Tranquilidade',
+      nome: 'Generali',
       site: 'https://www.generalitranquilidade.pt',
       linhas: [
         { tipo: 'Automóvel, 24 horas, também do estrangeiro', numero: '213 863 322', tel: '+351213863322', nota: FIXA },

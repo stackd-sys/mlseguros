@@ -22,7 +22,7 @@ const img = (k: string, sizes: string, extra: Record<string, unknown> = {}) => (
 const perguntas: [string, string][] = [
   ['O que faz um mediador de seguros?', 'Pede propostas a várias seguradoras, compara-as consigo e trata do contrato. Depois, faz as alterações à apólice e ajuda quando há um sinistro.'],
   ['Fazer o seguro com um mediador fica mais caro?', 'Não. O preço da apólice é o da seguradora. A diferença é ter alguém que compara várias companhias por si e que atende quando precisa.'],
-  ['Com que seguradoras trabalham?', `Com a ${insurers.slice(0, -1).map((i) => i.name).join(', a ')} e a ${insurers.at(-1)!.name}, entre outras.`],
+  ['Com que seguradoras trabalham?', `Com a ${insurers.slice(0, -1).map((i) => i.name).join(', a ')} e a ${insurers.at(-1)!.name}.`],
   ['Posso passar os meus seguros para a ML Seguros?', 'Sim. Vemos as apólices que tem e, se decidir mudar, tratamos da mudança na data de renovação, sem ficar nenhum dia sem seguro.'],
   ['Tive um acidente. O que faço primeiro?', 'Ponha-se em segurança e ligue-nos. No carro, preencha a Declaração Amigável com o outro condutor e tire fotografias.'],
 ];
