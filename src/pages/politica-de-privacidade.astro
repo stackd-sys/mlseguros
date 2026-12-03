@@ -28,12 +28,12 @@ const medicao = Boolean(company.medicaoUrl);
 
     <h3>Que dados tratamos</h3>
     <ul>
-      <li><strong>Pedidos pelo site:</strong> nome, contactos, o seguro que procura e a mensagem que nos envia. Não pedimos dados de saúde através do site.</li>
-      <li><strong>Clientes:</strong> nome, NIF, data de nascimento, profissão, contactos, morada, IBAN para o pagamento dos prémios e, se o indicar, um contacto de emergência.</li>
+      <li><strong>Pedidos pelo site:</strong> nome, telemóvel, email, o seguro que procura, a melhor altura para o contactarmos, a mensagem que nos envia e se quer receber novidades. Nos pedidos para empresas, também o nome da empresa, a atividade e o número de trabalhadores. Na participação de um sinistro, o número da apólice ou a matrícula, se o indicar. Não pedimos dados de saúde através do site.</li>
+      <li><strong>Clientes:</strong> nome, NIF, data de nascimento, profissão, contactos, morada, IBAN para o pagamento dos prémios e, se o indicar, um contacto de emergência. Quando a lei o exige (por exemplo, nos seguros de vida), o tipo, o número e a validade do documento de identificação e uma cópia dele.</li>
       <li><strong>Os seus seguros:</strong> propostas, apólices, recibos, sinistros, dados sobre o que segura (por exemplo, a matrícula do veículo ou a morada da casa) e os documentos que nos entrega.</li>
       <li><strong>Dados de saúde:</strong> nos seguros de vida, de saúde e de acidentes, e em alguns sinistros, só os necessários para a proposta, o contrato ou a participação, com o seu consentimento explícito.</li>
-      <li><strong>Contactos connosco:</strong> as notas dos telefonemas, emails e reuniões{area && ', e os pedidos que faz na área de cliente'}.</li>
-      {area && <li><strong>Área de cliente:</strong> o email com que entra, a data do convite e do último acesso, e as suas escolhas sobre privacidade e marketing, com a data e a forma como as fez. A palavra-passe é guardada de forma que nem nós a conseguimos ver.</li>}
+      <li><strong>Contactos connosco:</strong> as notas dos telefonemas, emails, mensagens e reuniões, e as reclamações que nos apresentar{area && ', e os pedidos que faz na área de cliente'}.</li>
+      {area && <li><strong>Área de cliente:</strong> o email com que entra, a data do convite e do último acesso, e as suas escolhas sobre privacidade e marketing, com a data e a forma como as fez. Se ligar as notificações, o endereço que o telemóvel ou o browser nos dá para lhas enviar. A palavra-passe é guardada de forma que nem nós a conseguimos ver.</li>}
       <li><strong>Outras pessoas:</strong> se nos der dados de outras pessoas (segurados, beneficiários, condutores, familiares), informe-as de que o fez.{area && ' Se recomendar alguém na área de cliente, guardamos o nome, o contacto e o seguro que procura, e a sua indicação de que essa pessoa autorizou o contacto.'}</li>
     </ul>
 
@@ -44,7 +44,7 @@ const medicao = Boolean(company.medicaoUrl);
       {area && <li><strong>Área de cliente:</strong> mostrar-lhe os seus seguros e documentos e receber os seus pedidos. Base legal: a execução do contrato (alínea b).</li>}
       <li><strong>Cumprir obrigações legais:</strong> os deveres de um mediador de seguros perante a ASF, a faturação e as obrigações fiscais, a prevenção do branqueamento de capitais nos seguros de vida e os pedidos de autoridades. Base legal: obrigação legal (alínea c).</li>
       <li><strong>Novidades, campanhas e propostas de novos seguros</strong>, por email, SMS ou telefone. Base legal: o seu consentimento (alínea a), que pode retirar quando quiser. Sem ele, não lhe enviamos campanhas, mas continua a receber tudo o que diz respeito aos seus seguros: renovações, recibos e sinistros. Nas newsletters, medimos se o email foi aberto e em que ligações carregou, para saber o que lhe interessa. Cada newsletter tem uma ligação para deixar de a receber.</li>
-      <li><strong>Medir as visitas ao site e o resultado das campanhas</strong>, com o Google Analytics e o Google Ads. Base legal: o seu consentimento (alínea a), dado no aviso de cookies, que pode mudar quando quiser.</li>
+      <li><strong>Medir as visitas ao site e o resultado das campanhas</strong>, com o Google Analytics, o Google Ads e o píxel da Meta. Base legal: o seu consentimento (alínea a), dado no aviso de cookies, que pode mudar quando quiser.</li>
       {medicao && <li><strong>Melhorar o site com a nossa própria medição:</strong> que páginas são vistas, quanto tempo se lê, até onde e onde se clica, e de onde chegam as visitas. Base legal: o nosso interesse legítimo em perceber como o site é usado, para o melhorar (alínea f). Pode opor-se, como se explica em <a href="#medicao">Medição do próprio site</a>.</li>}
       <li><strong>Demonstrar as suas escolhas e defender direitos:</strong> guardamos quando e como deu ou retirou o consentimento, e um registo das alterações feitas aos seus dados. Base legal: o nosso interesse legítimo em provar o cumprimento da lei e em nos defendermos num litígio (alínea f).</li>
     </ul>
@@ -55,7 +55,18 @@ const medicao = Boolean(company.medicaoUrl);
       <li><strong>Outros mediadores com quem trabalhamos</strong>, quando o seu seguro é colocado através deles, só com os dados necessários para isso.</li>
       <li><strong>Autoridades:</strong> a ASF, a Autoridade Tributária, os tribunais e outras entidades públicas, quando a lei o exige.</li>
       <li><strong>Google</strong> (Google Tag Manager, Google Analytics e Google Ads), nos termos descritos em «Cookies».</li>
-      <li><strong>Prestadores de serviços</strong> que nos ajudam a funcionar (alojamento do site{area && ' e da área de cliente'}, base de dados, envio de email, informática e contabilidade). Tratam os dados só por nossa conta, com um contrato que os obriga a protegê-los.</li>
+      <li><strong>Meta</strong> (Meta Platforms Ireland): o píxel da Meta, só se aceitar os cookies de marketing, nos termos descritos em «Cookies». E o WhatsApp, quando nos escreve por lá ou o escolhe para falarmos consigo: as mensagens passam pelos serviços da WhatsApp Ireland.</li>
+      <li><strong>Prestadores de serviços</strong> que nos ajudam a funcionar. Tratam os dados só por nossa conta, com um contrato que os obriga a protegê-los:
+        <ul>
+          <li>Vercel: alojamento do site{area && ', da área de cliente'} e do nosso sistema de gestão.</li>
+          <li>Supabase: base de dados, ficheiros e contas de acesso do nosso sistema de gestão{area && ' e da área de cliente'}.</li>
+          <li>Resend: envio dos pedidos feitos no site, dos emails do nosso sistema de gestão e das newsletters.</li>
+          <li>Microsoft (Microsoft 365): o nosso email.</li>
+          <li>Stackd: desenvolvimento e manutenção do site e do sistema de gestão.</li>
+          {area && <li>Apple, Google ou Mozilla, conforme o seu telemóvel ou browser, se ligar as notificações da área de cliente: entregam a notificação, que segue cifrada.</li>}
+          <li>O nosso contabilista: a contabilidade e as obrigações fiscais.</li>
+        </ul>
+      </li>
     </ul>
     <p>Não vendemos dados a ninguém.</p>
 
@@ -79,7 +90,7 @@ const medicao = Boolean(company.medicaoUrl);
     <p>Não tomamos decisões sobre si baseadas apenas em tratamento automatizado. A aceitação e o preço de cada seguro são decididos pela seguradora, segundo as suas regras.</p>
 
     <h3>Segurança</h3>
-    <p>Só a equipa da {company.name} acede aos dados dos clientes, cada pessoa com a sua conta.{area && ' Na área de cliente, cada cliente vê apenas os seus seguros e os das pessoas que lhe estão associadas (por exemplo, os filhos menores ou a sua empresa).'} As ligações são cifradas e as alterações ficam registadas. Se houver uma violação de dados que o possa afetar, avisamos nos termos da lei.</p>
+    <p>Só a equipa da {company.name} acede aos dados dos clientes, cada pessoa com a sua conta, e os prestadores de serviços acima apenas quando é preciso para o trabalho que fazem por nossa conta.{area && ' Na área de cliente, cada cliente vê apenas os seus seguros e os das pessoas que lhe estão associadas (por exemplo, os filhos menores ou a sua empresa).'} As ligações são cifradas e as alterações ficam registadas. Se houver uma violação de dados que o possa afetar, avisamos nos termos da lei.</p>
 
     {medicao && (
       <>
@@ -98,6 +109,7 @@ const medicao = Boolean(company.medicaoUrl);
       <li><strong>Estatística</strong> (Google Analytics 4): <code>_ga</code> e <code>_ga_*</code>, da Google, distinguem visitas e sessões, para sabermos que páginas são vistas e de onde vêm os visitantes. Duram até 2 anos.</li>
       {medicao && <li><strong>Estatística</strong> (medição do próprio site): <code>ml_v</code>, <code>ml_s</code> e <code>ml_o</code>, da ML Seguros, guardados no armazenamento local do browser. Distinguem o browser (até 13 meses) e a visita (30 minutos) e guardam de onde veio a última visita (30 dias), para sabermos quem volta ao site e de onde chegam os pedidos. Sem eles, a medição continua sem nada guardado no browser (ver <a href="#medicao">Medição do próprio site</a>).</li>}
       <li><strong>Marketing</strong> (Google Ads): <code>_gcl_au</code> e <code>_gcl_aw</code>, da Google, medem os pedidos que chegam através de anúncios e permitem mostrar anúncios a quem já visitou o site. Duram até 90 dias. A Google pode usar também cookies nos seus próprios domínios.</li>
+      <li><strong>Marketing</strong> (píxel da Meta): <code>_fbp</code>, da Meta, e <code>fr</code>, no domínio facebook.com, medem as visitas e os pedidos que chegam através de anúncios no Facebook e no Instagram e permitem mostrar anúncios a quem já visitou o site. Duram até 90 dias. Sem os cookies de marketing aceites, o píxel da Meta não é carregado. A Meta pode tratar estes dados nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA.</li>
     </ul>
     <p>Usamos o modo de consentimento da Google (Consent Mode). O Google Tag Manager é carregado em todas as visitas para aplicar a sua escolha. Se recusar, as ferramentas da Google não guardam nem leem cookies no seu browser, mas recebem sinais sem cookies nem identificadores, por exemplo que uma página foi vista ou que foi enviado um pedido. A Google usa esses sinais para estimar estatísticas e conversões de forma agregada, sem o identificar. A Google LLC pode tratar estes dados nos Estados Unidos, ao abrigo do Quadro de Privacidade de Dados UE-EUA.</p>
     <p>As ligações para o Google Maps abrem o site da Google, que tem a sua própria política de privacidade. A secção de avaliações mostra avaliações publicadas no Google Maps: o texto e as fotografias dos autores vêm dos servidores da Google, que recebem o endereço de rede de quem vê a página.</p>

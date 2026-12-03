@@ -76,8 +76,8 @@ export const company = {
 // Versão da política de privacidade. Ao alterá-la, subir também VERSAO_POLITICA
 // no CRM (lib/rgpd.ts), para a área de cliente pedir de novo a confirmação.
 export const privacy = {
-  version: '2026-11',
-  updated: '24 de novembro de 2026',
+  version: '2026-12',
+  updated: '3 de dezembro de 2026',
 };
 
 // Seguradoras com que a ML trabalha (texto; logótipos só com autorização das marcas).
