@@ -43,6 +43,8 @@ const medicao = Boolean(company.medicaoUrl);
       <li><strong>Mediar e gerir os seus seguros:</strong> colocar o contrato numa seguradora, tratar das renovações, dos recibos e das alterações, e acompanhá-lo nos sinistros. Base legal: a execução do contrato (alínea b).</li>
       {area && <li><strong>Área de cliente:</strong> mostrar-lhe os seus seguros e documentos e receber os seus pedidos. Base legal: a execução do contrato (alínea b).</li>}
       <li><strong>Cumprir obrigações legais:</strong> os deveres de um mediador de seguros perante a ASF, a faturação e as obrigações fiscais, a prevenção do branqueamento de capitais nos seguros de vida e os pedidos de autoridades. Base legal: obrigação legal (alínea c).</li>
+      <li><strong>Tratar dados de saúde</strong>, só quando são precisos para a proposta, o contrato ou um sinistro. Base legal: o seu consentimento explícito (artigo 9.º, n.º 2, alínea a), do RGPD) e, num sinistro ou num litígio, a declaração, o exercício ou a defesa de um direito (alínea f) do mesmo número).</li>
+      <li><strong>Pedir-lhe uma avaliação no Google</strong>, de forma pontual e por mensagem de uma pessoa da equipa, quando faz sentido (por exemplo, depois de resolvermos um sinistro). Base legal: o nosso interesse legítimo em dar a conhecer a opinião dos clientes (alínea f). Se não quiser receber estes pedidos, diga-nos e não voltamos a pedir.</li>
       <li><strong>Novidades, campanhas e propostas de novos seguros</strong>, por email, SMS ou telefone. Base legal: o seu consentimento (alínea a), que pode retirar quando quiser. Sem ele, não lhe enviamos campanhas, mas continua a receber tudo o que diz respeito aos seus seguros: renovações, recibos e sinistros. Nas newsletters, medimos se o email foi aberto e em que ligações carregou, para saber o que lhe interessa. Cada newsletter tem uma ligação para deixar de a receber.</li>
       <li><strong>Medir as visitas ao site e o resultado das campanhas</strong>, com o Google Analytics, o Google Ads e o píxel da Meta. Base legal: o seu consentimento (alínea a), dado no aviso de cookies, que pode mudar quando quiser.</li>
       {medicao && <li><strong>Melhorar o site com a nossa própria medição:</strong> que páginas são vistas, quanto tempo se lê, até onde e onde se clica, e de onde chegam as visitas. Base legal: o nosso interesse legítimo em perceber como o site é usado, para o melhorar (alínea f). Pode opor-se, como se explica em <a href="#medicao">Medição do próprio site</a>.</li>}
@@ -59,7 +61,8 @@ const medicao = Boolean(company.medicaoUrl);
       <li><strong>Prestadores de serviços</strong> que nos ajudam a funcionar. Tratam os dados só por nossa conta, com um contrato que os obriga a protegê-los:
         <ul>
           <li>Vercel: alojamento do site{area && ', da área de cliente'} e do nosso sistema de gestão.</li>
-          <li>Supabase: base de dados, ficheiros e contas de acesso do nosso sistema de gestão{area && ' e da área de cliente'}.</li>
+          <li>Supabase: base de dados, ficheiros e contas de acesso do nosso sistema de gestão{area && ' e da área de cliente'}, guardados na União Europeia.</li>
+          <li>Libax: o programa de gestão da mediação que usamos até concluirmos a passagem para o nosso sistema de gestão.</li>
           <li>Resend: envio dos pedidos feitos no site, dos emails do nosso sistema de gestão e das newsletters.</li>
           <li>Microsoft (Microsoft 365): o nosso email.</li>
           <li>Stackd: desenvolvimento e manutenção do site e do sistema de gestão.</li>
@@ -76,10 +79,11 @@ const medicao = Boolean(company.medicaoUrl);
     <h3>Durante quanto tempo</h3>
     <ul>
       <li><strong>Pedidos que não resultem em contrato:</strong> são apagados ao fim de 12 meses.</li>
-      <li><strong>Clientes:</strong> enquanto tiver seguros connosco. Depois, só o que a lei obriga a guardar: 10 anos para a faturação e os documentos contabilísticos, 7 anos depois do fim da relação para os documentos de prevenção do branqueamento de capitais e 5 anos depois do fim do contrato, o prazo para fazer valer direitos de um contrato de seguro.</li>
+      <li><strong>Clientes:</strong> enquanto tiver seguros connosco. Depois de o último contrato terminar, guardamos os seus dados durante 5 anos, o prazo para fazer valer direitos de um contrato de seguro, ou 7 anos se teve seguros de vida, como manda a lei de prevenção do branqueamento de capitais. No fim desse prazo, apagamos tudo o que o identifica e ficam apenas registos sem dados pessoais (por exemplo, valores de prémios), apagados aos 10 anos, o prazo dos documentos contabilísticos. Se nos autorizou o marketing, os seus dados ficam até retirar essa autorização.</li>
       {medicao && <li><strong>Medição do próprio site:</strong> os registos das visitas são apagados ao fim de 13 meses.</li>}
       <li><strong>Marketing:</strong> até retirar o consentimento. Guardamos o registo das suas escolhas enquanto for preciso para as demonstrar.</li>
-      {area && <li><strong>Área de cliente:</strong> o acesso é desativado quando deixa de ser nosso cliente.</li>}
+      {area && <li><strong>Área de cliente:</strong> a conta é apagada automaticamente 90 dias depois de deixar de ter seguros connosco, ou antes, se nos pedir.</li>}
+      <li><strong>Registo das alterações:</strong> segue o prazo dos dados a que diz respeito. Se a sua ficha for eliminada, fica só a indicação de que uma ficha foi eliminada, por quem e quando, sem o seu nome.</li>
     </ul>
 
     <h3>Os seus direitos</h3>

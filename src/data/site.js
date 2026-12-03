@@ -49,7 +49,7 @@ export const company = {
   years: 25,
   google: {
     placeId: 'ChIJk4sSUXQnHw0Rx610-IWEwb4',
-    count: 25,
+    count: 29,
     href: 'https://www.google.com/maps/place/?q=place_id:ChIJk4sSUXQnHw0Rx610-IWEwb4',
     write: 'https://search.google.com/local/writereview?placeid=ChIJk4sSUXQnHw0Rx610-IWEwb4',
   },
