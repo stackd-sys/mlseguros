@@ -16,21 +16,15 @@ const gtmId = site.gtm;
     });
     gtag('set', 'ads_data_redaction', true);
     gtag('set', 'url_passthrough', true);
-    var marketing = false;
     try {
       var m = document.cookie.match(/(?:^|; )ml_consent=([^;]*)/);
       var c = m ? decodeURIComponent(m[1]).split('|') : [];
       if (c[0] === '1') {
         var est = c[1] === '1' ? 'granted' : 'denied';
         var mkt = c[2] === '1' ? 'granted' : 'denied';
-        marketing = c[2] === '1';
         gtag('consent', 'update', { analytics_storage: est, ad_storage: mkt, ad_user_data: mkt, ad_personalization: mkt, personalization_storage: mkt });
       }
     } catch (e) {}
-    // Etiquetas de outras empresas (o píxel da Meta é HTML personalizado) não
-    // respeitam o Consent Mode: sem os cookies de marketing aceites, o GTM não
-    // as corre. Depois de aceitar, entram a partir da página seguinte.
-    if (!marketing) window.dataLayer.push({ 'gtm.blocklist': ['html', 'nonGoogleScripts', 'nonGooglePixels', 'nonGoogleIframes'] });
     if (!mapa) (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', gtmId);
   </script>
 )}

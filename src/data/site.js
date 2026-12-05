@@ -77,7 +77,7 @@ export const company = {
 // no CRM (lib/rgpd.ts), para a área de cliente pedir de novo a confirmação.
 export const privacy = {
   version: '2026-12',
-  updated: '3 de dezembro de 2026',
+  updated: '5 de dezembro de 2026',
 };
 
 // Seguradoras com que a ML trabalha (texto; logótipos só com autorização das marcas).
