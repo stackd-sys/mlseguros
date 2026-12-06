@@ -1,6 +1,7 @@
 ---
 titulo: "A água veio do vizinho de cima. Quem paga?"
-descricao: "Infiltrações vindas do andar de cima ou do telhado do prédio: quem paga os estragos, que seguro é chamado e o que fazer para o processo andar depressa."
+tituloSeo: "Infiltração do vizinho de cima. Quem paga os danos?"
+descricao: "Danos por água vindos do vizinho de cima, do telhado ou dos canos do prédio. Quem paga os estragos, que seguro é chamado e o que fazer primeiro."
 resumo: "Se a água vem da casa do vizinho, quem paga é, em regra, o vizinho, através da responsabilidade civil do seguro da casa dele. Se vem do telhado ou dos canos comuns do prédio, é o condomínio. Se tiver a cobertura de danos por água, participe também à sua seguradora, que pode tratar dos estragos e acertar depois com a outra."
 foto: sinistros
 foto2: sinistros2

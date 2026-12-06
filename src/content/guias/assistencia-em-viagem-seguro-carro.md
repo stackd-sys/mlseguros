@@ -1,6 +1,7 @@
 ---
 titulo: "O que cobre a assistência em viagem do carro"
-descricao: "Reboque, transporte, alojamento e carro de substituição: o que a assistência em viagem do seguro automóvel costuma incluir e os limites a confirmar."
+tituloSeo: "Assistência em viagem do seguro automóvel"
+descricao: "Reboque, transporte, hotel e carro de substituição. O que a assistência em viagem do seguro automóvel costuma cobrir, os limites e como pedir o reboque."
 resumo: "A assistência em viagem ajuda quando o carro avaria ou tem um acidente: reboque até à oficina, transporte das pessoas, alojamento se ficar longe de casa e, em algumas apólices, carro de substituição. Cada apólice tem limites de quilómetros, noites e dias. Ligue sempre para a linha de assistência antes de chamar um reboque por sua conta."
 foto: sobre3
 ramo: automovel

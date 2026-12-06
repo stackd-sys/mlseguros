@@ -18,3 +18,9 @@ jobs:
         run: |
           test -n "$HOOK" || { echo "Falta o segredo VERCEL_DEPLOY_HOOK"; exit 1; }
           curl -fsS -X POST "$HOOK"
+
+  avisar:
+    needs: publicar
+    uses: ./.github/workflows/indexnow.yml
+    with:
+      esperar: 300

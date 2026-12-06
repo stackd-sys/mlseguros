@@ -1,6 +1,7 @@
 ---
 titulo: "Vai de carro ao estrangeiro? O que o seguro cobre"
-descricao: "Na União Europeia, o seguro obrigatório do carro vale sem papéis extra. O que levar, como preencher a Declaração Amigável lá fora e a quem reclamar depois."
+tituloSeo: "Seguro do carro no estrangeiro e carta verde"
+descricao: "Na União Europeia, o seguro obrigatório do carro vale sem papéis extra. Quando levar o certificado internacional, o que mais levar e a quem reclamar depois."
 resumo: "O seguro obrigatório português cobre a responsabilidade civil em toda a União Europeia e noutros países europeus, nas condições exigidas no país onde está. Leve o certificado de seguro e confirme se a assistência em viagem vale no destino. Se tiver um acidente com um carro de lá e a culpa for do outro condutor, pode reclamar em Portugal, através do representante da seguradora estrangeira."
 foto: hero
 foto2: automovel2

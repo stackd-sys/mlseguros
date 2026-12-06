@@ -1,0 +1,30 @@
+# Depois de cada publicação do site em produção, avisa o Bing e os outros
+# motores do IndexNow (scripts/indexnow.mjs). A Vercel cria um deployment no
+# GitHub a cada push; as publicações dos guias (Deploy Hook) chamam este fluxo
+# no fim de publicar-guias.yml.
+name: Avisar motores de pesquisa
+
+on:
+  deployment_status:
+  workflow_call:
+    inputs:
+      esperar:
+        description: Segundos à espera de a Vercel acabar a publicação
+        type: number
+        default: 0
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    if: github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Esperar pela publicação
+        if: inputs.esperar > 0
+        run: sleep ${{ inputs.esperar }}
+      - name: Enviar o mapa do site ao IndexNow
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://mlseguros.pt' }}
+          INDEXNOW_CHAVE: 28bec693d5630e7adccda1c6b2c93dfb
+        run: node scripts/indexnow.mjs

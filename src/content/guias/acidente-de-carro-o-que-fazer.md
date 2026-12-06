@@ -1,6 +1,7 @@
 ---
 titulo: "O que fazer depois de um acidente de carro"
-descricao: "Os passos depois de um acidente de carro: segurança, fotografias, Declaração Amigável e o prazo de 8 dias para participar o acidente à seguradora."
+tituloSeo: "O que fazer em caso de acidente de carro"
+descricao: "Os passos num acidente de carro: segurança, fotografias, como preencher a Declaração Amigável e o prazo de 8 dias para participar à seguradora."
 resumo: "Ponha-se em segurança e, se houver feridos, ligue 112. Se houver outro carro envolvido, preencha a Declaração Amigável com o outro condutor e tire fotografias. Depois participe o acidente à seguradora: em regra, tem 8 dias para o fazer. Se o seguro for feito connosco, ligue-nos e tratamos da participação."
 foto: automovel
 foto2: automovel2
